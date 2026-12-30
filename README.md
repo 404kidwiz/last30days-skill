@@ -1,14 +1,19 @@
-# last30days
+<a name="last30days"></a>![Last 30 Days — A calendar leaf becomes a research digest under a magnifying glass.](assets/skill-cover.png)
 
-> Research what people **actually** say about any topic in the last 30 days.
+**Last 30 Days groups recent discussions by story so you can see where different communities agree or disagree.**
 
-![last30days](./assets/poster-wide-v2.png)
+[Start](#quick-start) · [Sources](#sources-covered) · [Config](#configuration) · [Credits](#credits)
 
-A Claude Code skill that pulls real posts, discussions, reactions, and engagement signals from Reddit, X/Twitter, YouTube, TikTok, Hacker News, Polymarket, GitHub, Bluesky, and the web — then groups everything by **story and theme**, not by source.
+<details>
+<summary><strong>Try a research question</strong></summary>
+
+What have developers reported about React 19 over the past 30 days? Group recurring problems by theme, cite the original discussions and distinguish first-hand reports from speculation.
+
+</details>
 
 Built by [@mvanhorn](https://github.com/mvanhorn) · v3.2.1 · MIT · Deployed and extended by [DaWizKid](https://github.com/404kidwiz)
 
----
+The `last30days` skill for Claude Code combines posts, comments and engagement signals from the sources you configure. Coverage depends on the access available to each source.
 
 ## Why this exists
 
@@ -368,9 +373,9 @@ This repository is deployed and extended by [DaWizKid (404kidwiz)](https://githu
 
 **Original author:** [@mvanhorn](https://github.com/mvanhorn)
 **Original repository:** [github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-**License:** MIT — see [LICENSE](./LICENSE) if included upstream
+**License** · [MIT license in the original repository](https://github.com/mvanhorn/last30days-skill/blob/main/LICENSE)
 
-**This fork maintained by:** [DaWizKid](https://github.com/404kidwiz) — former music producer turned AI developer, Atlanta metro. Building AI-native workflows and tools on Claude Code + Comfy Cloud + Higgsfield.
+**This fork maintained by:** [DaWizKid](https://github.com/404kidwiz) — Atlanta-based developer building workflows for Claude Code, Comfy Cloud and Higgsfield.
 
 ---
 
@@ -378,8 +383,8 @@ This repository is deployed and extended by [DaWizKid (404kidwiz)](https://githu
 
 | Skill | Description |
 |-------|-------------|
-| [comfy-prompt](https://github.com/404kidwiz/comfy-prompt) | Claude Code skill for Comfy Cloud — 30+ image/video models, MCSLA prompting, cost tracking |
-| [prompt-master](https://github.com/404kidwiz) | Optimized prompt generation for any AI tool |
+| [comfy-prompt](https://github.com/404kidwiz/comfy-prompt-skill) | Claude Code skill for Comfy Cloud — 30+ image/video models, MCSLA prompting, cost tracking |
+| `prompt-master` | Optimized prompt generation for any AI tool |
 
 ---
 
